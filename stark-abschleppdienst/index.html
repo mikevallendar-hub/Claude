@@ -1,0 +1,1589 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="STARK Abschleppdienst – 24/7 Pannenhilfe, Abschleppen & Fahrzeugtransport in Koblenz und Umgebung. Schnell, sicher und zuverlässig. Jetzt anrufen!" />
+  <meta name="keywords" content="Abschleppdienst Koblenz, Pannenhilfe Koblenz, Abschleppen Mülheim-Kärlich, 24h Abschleppdienst, Fahrzeugtransport Koblenz, Unfallbergung Koblenz" />
+  <meta name="author" content="STARK Abschleppdienst" />
+  <meta property="og:title" content="STARK Abschleppdienst – 24/7 Pannenhilfe & Abschleppen Koblenz" />
+  <meta property="og:description" content="Schnell. Sicher. STARK. Ihr zuverlässiger Partner bei Panne & Unfall – 24 Stunden, 365 Tage. Jetzt anrufen: 0261 / 960 955-0" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.stark-abschleppdienst.de" />
+  <title>STARK Abschleppdienst – 24/7 Pannenhilfe & Abschleppen Koblenz</title>
+
+  <!-- Structured Data for Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "STARK Abschleppdienst",
+    "image": "",
+    "telephone": "+49-261-960955-0",
+    "email": "Info@stark-abschleppdienst.de",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Florinskaul 7",
+      "addressLocality": "Mülheim-Kärlich",
+      "postalCode": "56218",
+      "addressCountry": "DE"
+    },
+    "openingHours": "Mo-Su 00:00-24:00",
+    "priceRange": "€€",
+    "description": "24/7 Abschleppdienst und Pannenhilfe in Koblenz und Umgebung",
+    "areaServed": "Koblenz, Neuwied, Andernach, Montabaur, Lahnstein, Mülheim-Kärlich"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    :root {
+      --red: #C62828;
+      --red-dark: #8E0000;
+      --red-light: #EF5350;
+      --dark: #111111;
+      --dark-2: #1C1C1C;
+      --dark-3: #2A2A2A;
+      --gray: #555555;
+      --gray-light: #888888;
+      --border: #E0E0E0;
+      --bg-light: #F7F7F7;
+      --white: #FFFFFF;
+      --yellow: #FFB300;
+      --radius: 10px;
+      --shadow: 0 4px 24px rgba(0,0,0,0.10);
+      --shadow-lg: 0 8px 48px rgba(0,0,0,0.18);
+      --transition: 0.22s ease;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--white);
+      color: var(--dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    ul { list-style: none; }
+
+    /* ─── TOPBAR ─── */
+    .topbar {
+      background: var(--dark);
+      color: #ccc;
+      font-size: 0.82rem;
+      padding: 8px 0;
+      position: relative;
+      z-index: 200;
+    }
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .topbar a { color: #ccc; transition: color var(--transition); }
+    .topbar a:hover { color: var(--white); }
+    .topbar .left, .topbar .right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .topbar i { margin-right: 5px; color: var(--red-light); }
+    .topbar .badge-24 {
+      background: var(--red);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.75rem;
+      padding: 2px 10px;
+      border-radius: 20px;
+      letter-spacing: 0.5px;
+    }
+
+    /* ─── HEADER / NAV ─── */
+    header {
+      background: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.10);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 0;
+      height: 72px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 900;
+      font-size: 1.5rem;
+      letter-spacing: -0.5px;
+      color: var(--dark);
+    }
+    .logo .logo-icon {
+      width: 46px;
+      height: 46px;
+      background: var(--red);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.3rem;
+    }
+    .logo span.stark { color: var(--red); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--dark);
+      transition: color var(--transition);
+      position: relative;
+      padding-bottom: 2px;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0; right: 0;
+      height: 2px;
+      background: var(--red);
+      transform: scaleX(0);
+      transition: transform var(--transition);
+    }
+    .nav-links a:hover { color: var(--red); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+
+    .nav-cta {
+      background: var(--red);
+      color: white !important;
+      padding: 10px 22px;
+      border-radius: var(--radius);
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: background var(--transition), transform var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-cta:hover {
+      background: var(--red-dark) !important;
+      color: white !important;
+      transform: translateY(-1px);
+    }
+    .nav-cta::after { display: none !important; }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .hamburger span {
+      display: block;
+      width: 26px;
+      height: 2px;
+      background: var(--dark);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    .mobile-menu {
+      display: none;
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      padding: 20px 0;
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a {
+      display: block;
+      padding: 12px 0;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--dark);
+      border-bottom: 1px solid var(--border);
+      transition: color var(--transition);
+    }
+    .mobile-menu a:last-child { border-bottom: none; }
+    .mobile-menu a:hover { color: var(--red); }
+    .mobile-call-btn {
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--red);
+      color: white !important;
+      padding: 14px;
+      border-radius: var(--radius);
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    /* ─── CONTAINER ─── */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      background: linear-gradient(135deg, var(--dark) 0%, var(--dark-3) 60%, #3a0000 100%);
+      color: white;
+      padding: 90px 0 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(198,40,40,0.25) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -80px; left: -80px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(198,40,40,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero .container {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(198,40,40,0.2);
+      border: 1px solid rgba(198,40,40,0.5);
+      color: #ff8a80;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      letter-spacing: -1px;
+    }
+    .hero h1 .highlight { color: var(--red-light); }
+    .hero p {
+      font-size: 1.08rem;
+      color: #bbb;
+      margin-bottom: 36px;
+      max-width: 480px;
+      line-height: 1.7;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--red);
+      color: white;
+      padding: 15px 30px;
+      border-radius: var(--radius);
+      font-weight: 700;
+      font-size: 1rem;
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+      box-shadow: 0 4px 20px rgba(198,40,40,0.4);
+    }
+    .btn-primary:hover {
+      background: var(--red-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(198,40,40,0.5);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255,255,255,0.08);
+      color: white;
+      padding: 15px 28px;
+      border-radius: var(--radius);
+      font-weight: 600;
+      font-size: 1rem;
+      border: 1px solid rgba(255,255,255,0.2);
+      transition: background var(--transition), transform var(--transition);
+    }
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.15);
+      transform: translateY(-2px);
+    }
+    .hero-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.10);
+      border-radius: 16px;
+      padding: 36px;
+      backdrop-filter: blur(10px);
+    }
+    .hero-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      color: #eee;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-card h3 i { color: var(--red-light); }
+    .hero-services-list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.95rem;
+      color: #ccc;
+    }
+    .hero-services-list li:last-child { border-bottom: none; }
+    .hero-services-list li i {
+      color: var(--red-light);
+      width: 20px;
+      text-align: center;
+    }
+    .hero-phone {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.10);
+    }
+    .hero-phone a {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: white;
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .hero-phone a i {
+      width: 42px;
+      height: 42px;
+      background: var(--red);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(198,40,40,0.6); }
+      50% { box-shadow: 0 0 0 10px rgba(198,40,40,0); }
+    }
+    .hero-phone small {
+      display: block;
+      font-size: 0.78rem;
+      color: #888;
+      font-weight: 400;
+      margin-top: 2px;
+    }
+
+    /* ─── STATS BAR ─── */
+    .stats-bar {
+      background: var(--red);
+      color: white;
+      padding: 28px 0;
+    }
+    .stats-bar .container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      text-align: center;
+    }
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+    .stat-item .num {
+      font-size: 2.2rem;
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -1px;
+    }
+    .stat-item .label {
+      font-size: 0.82rem;
+      opacity: 0.85;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .stat-divider {
+      border-left: 1px solid rgba(255,255,255,0.25);
+    }
+
+    /* ─── SECTION HEADER ─── */
+    .section-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .section-tag {
+      display: inline-block;
+      background: rgba(198,40,40,0.08);
+      color: var(--red);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 5px 14px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+      border: 1px solid rgba(198,40,40,0.15);
+    }
+    .section-header h2 {
+      font-size: clamp(1.7rem, 3vw, 2.5rem);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+    .section-header p {
+      color: var(--gray);
+      font-size: 1.05rem;
+      max-width: 560px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    /* ─── SERVICES ─── */
+    .services { padding: 90px 0; background: var(--bg-light); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 36px 28px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--red);
+      transform: scaleX(0);
+      transition: transform var(--transition);
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(198,40,40,0.2);
+    }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-icon {
+      width: 58px;
+      height: 58px;
+      background: rgba(198,40,40,0.08);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      color: var(--red);
+      margin-bottom: 20px;
+      transition: background var(--transition), color var(--transition);
+    }
+    .service-card:hover .service-icon {
+      background: var(--red);
+      color: white;
+    }
+    .service-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .service-card p {
+      color: var(--gray);
+      font-size: 0.92rem;
+      line-height: 1.65;
+    }
+    .service-card .service-tags {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .service-tag {
+      background: var(--bg-light);
+      color: var(--gray);
+      font-size: 0.75rem;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-weight: 500;
+    }
+
+    /* ─── WHY US ─── */
+    .why-us { padding: 90px 0; }
+    .why-us .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+    }
+    .why-content h2 {
+      font-size: clamp(1.7rem, 2.8vw, 2.4rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 14px;
+      letter-spacing: -0.5px;
+    }
+    .why-content > p {
+      color: var(--gray);
+      font-size: 1rem;
+      line-height: 1.7;
+      margin-bottom: 36px;
+    }
+    .why-list { display: flex; flex-direction: column; gap: 18px; }
+    .why-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .why-item-icon {
+      width: 46px;
+      height: 46px;
+      min-width: 46px;
+      background: rgba(198,40,40,0.08);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--red);
+      font-size: 1.1rem;
+    }
+    .why-item h4 {
+      font-size: 0.97rem;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+    .why-item p { font-size: 0.88rem; color: var(--gray); line-height: 1.55; }
+    .why-visual {
+      background: linear-gradient(135deg, var(--dark) 0%, var(--dark-3) 100%);
+      border-radius: 20px;
+      padding: 44px 36px;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+    .why-visual::before {
+      content: '';
+      position: absolute;
+      top: -40px; right: -40px;
+      width: 250px; height: 250px;
+      background: radial-gradient(circle, rgba(198,40,40,0.3) 0%, transparent 70%);
+    }
+    .why-visual h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 28px;
+      position: relative;
+    }
+    .why-big-number {
+      font-size: 5rem;
+      font-weight: 900;
+      color: var(--red-light);
+      line-height: 1;
+      margin-bottom: 6px;
+      letter-spacing: -3px;
+      position: relative;
+    }
+    .why-big-label {
+      font-size: 1rem;
+      color: #999;
+      margin-bottom: 32px;
+      position: relative;
+    }
+    .why-checklist { position: relative; }
+    .why-checklist li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      font-size: 0.92rem;
+      color: #ccc;
+    }
+    .why-checklist li:last-child { border-bottom: none; }
+    .why-checklist li i { color: #4CAF50; font-size: 0.9rem; }
+
+    /* ─── EMERGENCY BANNER ─── */
+    .emergency {
+      background: linear-gradient(135deg, var(--red-dark) 0%, var(--red) 100%);
+      color: white;
+      padding: 64px 0;
+    }
+    .emergency .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .emergency-text h2 {
+      font-size: clamp(1.5rem, 2.8vw, 2.2rem);
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+    }
+    .emergency-text p { font-size: 1rem; opacity: 0.85; }
+    .emergency-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .btn-white {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: white;
+      color: var(--red);
+      padding: 15px 30px;
+      border-radius: var(--radius);
+      font-weight: 700;
+      font-size: 1rem;
+      transition: transform var(--transition), box-shadow var(--transition);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+    .btn-white:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+    }
+    .btn-outline-white {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: transparent;
+      color: white;
+      padding: 15px 28px;
+      border-radius: var(--radius);
+      font-weight: 600;
+      font-size: 1rem;
+      border: 2px solid rgba(255,255,255,0.5);
+      transition: background var(--transition), border-color var(--transition), transform var(--transition);
+    }
+    .btn-outline-white:hover {
+      background: rgba(255,255,255,0.12);
+      border-color: white;
+      transform: translateY(-2px);
+    }
+
+    /* ─── SERVICEGEBIET ─── */
+    .area { padding: 90px 0; background: var(--bg-light); }
+    .area-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: start;
+    }
+    .area-list-wrap h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .area-list-wrap h3 i { color: var(--red); }
+    .area-cities {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .city-tag {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: white;
+      border: 1px solid var(--border);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--dark);
+      transition: border-color var(--transition), color var(--transition);
+    }
+    .city-tag:hover { border-color: var(--red); color: var(--red); }
+    .city-tag i { color: var(--red); font-size: 0.75rem; }
+    .area-info {
+      background: var(--dark);
+      color: white;
+      border-radius: 16px;
+      padding: 40px 32px;
+    }
+    .area-info h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 24px; }
+    .area-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .area-info-item:last-child { border-bottom: none; }
+    .area-info-item i {
+      color: var(--red-light);
+      font-size: 1.1rem;
+      margin-top: 2px;
+      min-width: 20px;
+    }
+    .area-info-item h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 2px; }
+    .area-info-item p { font-size: 0.85rem; color: #999; line-height: 1.5; }
+
+    /* ─── KONTAKT ─── */
+    .contact { padding: 90px 0; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 50px;
+      align-items: start;
+    }
+    .contact-form-wrap h2 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+    }
+    .contact-form-wrap > p {
+      color: var(--gray);
+      margin-bottom: 32px;
+      font-size: 0.97rem;
+      line-height: 1.65;
+    }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { margin-bottom: 18px; }
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--dark);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.92rem;
+      color: var(--dark);
+      background: var(--white);
+      transition: border-color var(--transition), box-shadow var(--transition);
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--red);
+      box-shadow: 0 0 0 3px rgba(198,40,40,0.10);
+    }
+    .form-group textarea { resize: vertical; min-height: 110px; }
+    .form-submit {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--red);
+      color: white;
+      border: none;
+      padding: 14px 32px;
+      border-radius: var(--radius);
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background var(--transition), transform var(--transition);
+      width: 100%;
+      justify-content: center;
+    }
+    .form-submit:hover {
+      background: var(--red-dark);
+      transform: translateY(-1px);
+    }
+    .contact-info-box {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .contact-card {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+    }
+    .contact-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .contact-card h3 i { color: var(--red); }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .contact-item:last-child { border-bottom: none; }
+    .contact-item i {
+      color: var(--red);
+      margin-top: 2px;
+      width: 18px;
+      text-align: center;
+    }
+    .contact-item h4 { font-size: 0.82rem; color: var(--gray-light); margin-bottom: 2px; font-weight: 500; }
+    .contact-item a, .contact-item p {
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--dark);
+    }
+    .contact-item a:hover { color: var(--red); }
+    .social-links {
+      display: flex;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .social-link {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      transition: transform var(--transition), opacity var(--transition);
+    }
+    .social-link:hover { transform: translateY(-3px); opacity: 0.85; }
+    .social-link.fb { background: #1877F2; color: white; }
+    .social-link.ig { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: white; }
+    .social-link.tt { background: #000; color: white; }
+    .social-link.wa { background: #25D366; color: white; }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--dark);
+      color: #aaa;
+      padding: 60px 0 0;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 48px;
+    }
+    .footer-brand .logo { color: white; margin-bottom: 16px; }
+    .footer-brand p {
+      font-size: 0.88rem;
+      line-height: 1.7;
+      color: #888;
+      margin-bottom: 20px;
+    }
+    .footer-col h4 {
+      color: white;
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .footer-col ul li { margin-bottom: 10px; }
+    .footer-col ul li a {
+      font-size: 0.88rem;
+      color: #888;
+      transition: color var(--transition);
+    }
+    .footer-col ul li a:hover { color: white; }
+    .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 0.88rem;
+    }
+    .footer-contact-item i { color: var(--red-light); margin-top: 2px; min-width: 16px; }
+    .footer-contact-item a { color: #888; }
+    .footer-contact-item a:hover { color: white; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.07);
+      padding: 20px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: #555;
+    }
+    .footer-bottom a { color: #555; }
+    .footer-bottom a:hover { color: #888; }
+
+    /* ─── FLOATING CALL BUTTON (mobile) ─── */
+    .float-call {
+      display: none;
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 999;
+      background: var(--red);
+      color: white;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      box-shadow: 0 6px 24px rgba(198,40,40,0.5);
+      animation: pulse 2s infinite;
+      text-decoration: none;
+    }
+
+    /* ─── FORM SUCCESS MESSAGE ─── */
+    .form-success {
+      display: none;
+      background: #E8F5E9;
+      border: 1px solid #A5D6A7;
+      color: #2E7D32;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-top: 16px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      align-items: center;
+      gap: 10px;
+    }
+    .form-success.show { display: flex; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1024px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .topbar .left { display: none; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .hero .container { grid-template-columns: 1fr; gap: 36px; }
+      .hero-card { display: none; }
+      .stats-bar .container { grid-template-columns: repeat(2, 1fr); }
+      .stat-divider { border-left: none; }
+      .services-grid { grid-template-columns: 1fr; }
+      .why-us .container { grid-template-columns: 1fr; gap: 36px; }
+      .area-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .emergency .container { flex-direction: column; text-align: center; }
+      .float-call { display: flex; }
+    }
+
+    @media (max-width: 480px) {
+      .hero { padding: 60px 0 50px; }
+      .hero h1 { font-size: 1.9rem; }
+      .hero-buttons { flex-direction: column; }
+      .hero-buttons .btn-primary,
+      .hero-buttons .btn-secondary { justify-content: center; }
+      .stats-bar .container { grid-template-columns: repeat(2, 1fr); row-gap: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══ TOPBAR ═══ -->
+<div class="topbar">
+  <div class="container">
+    <div class="left">
+      <a href="mailto:Info@stark-abschleppdienst.de"><i class="fa-solid fa-envelope"></i>Info@stark-abschleppdienst.de</a>
+      <a href="#"><i class="fa-solid fa-location-dot"></i>Florinskaul 7, 56218 Mülheim-Kärlich</a>
+    </div>
+    <div class="right">
+      <span class="badge-24"><i class="fa-solid fa-clock"></i>24/7 Notdienst</span>
+      <a href="https://wa.me/49261960955" target="_blank"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ HEADER ═══ -->
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#home">
+        <div class="logo-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+        <span>STARK <span class="stark">Abschlepp</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#leistungen">Leistungen</a></li>
+        <li><a href="#warum-wir">Über uns</a></li>
+        <li><a href="#servicegebiet">Servicegebiet</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+        <li><a href="tel:026196095500" class="nav-cta"><i class="fa-solid fa-phone"></i>0261 / 960 955-0</a></li>
+      </ul>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+  <div class="container">
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#leistungen" onclick="toggleMenu()">Leistungen</a>
+      <a href="#warum-wir" onclick="toggleMenu()">Über uns</a>
+      <a href="#servicegebiet" onclick="toggleMenu()">Servicegebiet</a>
+      <a href="#kontakt" onclick="toggleMenu()">Kontakt</a>
+      <a href="tel:026196095500" class="mobile-call-btn"><i class="fa-solid fa-phone"></i>Jetzt anrufen: 0261 / 960 955-0</a>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-shield-halved"></i>
+        24/7 Notfallservice · Koblenz & Umgebung
+      </div>
+      <h1>
+        Schnell. Sicher.<br>
+        <span class="highlight">STARK.</span>
+      </h1>
+      <p>
+        Panne, Unfall oder Fahrzeugbergung — wir sind rund um die Uhr für Sie da.
+        Professioneller Abschleppdienst mit über 30 Jahren Erfahrung im Raum Koblenz.
+      </p>
+      <div class="hero-buttons">
+        <a href="tel:026196095500" class="btn-primary">
+          <i class="fa-solid fa-phone"></i>
+          Jetzt anrufen
+        </a>
+        <a href="#leistungen" class="btn-secondary">
+          <i class="fa-solid fa-list"></i>
+          Unsere Leistungen
+        </a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3><i class="fa-solid fa-truck-ramp-box"></i>Unsere Services</h3>
+      <ul class="hero-services-list">
+        <li><i class="fa-solid fa-car-burst"></i>Pannenhilfe & Starthilfe</li>
+        <li><i class="fa-solid fa-truck-moving"></i>Abschleppen & Bergung</li>
+        <li><i class="fa-solid fa-car"></i>Fahrzeugtransporte</li>
+        <li><i class="fa-solid fa-triangle-exclamation"></i>Unfallhilfe</li>
+        <li><i class="fa-solid fa-circle-minus"></i>Falschparker-Entfernung</li>
+        <li><i class="fa-solid fa-recycle"></i>Fahrzeugentsorgung</li>
+      </ul>
+      <div class="hero-phone">
+        <a href="tel:026196095500">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            0261 / 960 955-0
+            <small>24 Stunden, 365 Tage erreichbar</small>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STATS BAR ═══ -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stat-item">
+      <span class="num">24/7</span>
+      <span class="label">Erreichbar</span>
+    </div>
+    <div class="stat-item stat-divider">
+      <span class="num">30&nbsp;min</span>
+      <span class="label">Ø Reaktionszeit</span>
+    </div>
+    <div class="stat-item stat-divider">
+      <span class="num">50+</span>
+      <span class="label">Ortschaften</span>
+    </div>
+    <div class="stat-item stat-divider">
+      <span class="num">100&nbsp;km</span>
+      <span class="label">Einzugsgebiet</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ LEISTUNGEN ═══ -->
+<section class="services" id="leistungen">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Leistungen</span>
+      <h2>Was wir für Sie tun können</h2>
+      <p>Von der einfachen Pannenhilfe bis zur komplexen Fahrzeugbergung — wir haben für jede Situation die richtige Lösung.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-car-battery"></i></div>
+        <h3>Pannenhilfe</h3>
+        <p>Schnelle Hilfe direkt vor Ort — egal ob leere Batterie, Reifenpanne oder leer gefahrener Tank. Wir lösen Ihr Problem sofort.</p>
+        <div class="service-tags">
+          <span class="service-tag">Starthilfe</span>
+          <span class="service-tag">Batteriewechsel</span>
+          <span class="service-tag">Reifenwechsel</span>
+          <span class="service-tag">Kraftstofflieferung</span>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+        <h3>Abschleppdienst</h3>
+        <p>Professionelles Abschleppen defekter, verunfallter oder nicht fahrbereiter Fahrzeuge — sicher und schonend transportiert.</p>
+        <div class="service-tags">
+          <span class="service-tag">PKW</span>
+          <span class="service-tag">Motorrad</span>
+          <span class="service-tag">LKW</span>
+          <span class="service-tag">Oldtimer</span>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-car-burst"></i></div>
+        <h3>Unfallbergung</h3>
+        <p>Schnelle und professionelle Unfallstellensicherung und Fahrzeugbergung. Wir koordinieren und handeln sofort.</p>
+        <div class="service-tags">
+          <span class="service-tag">Bergung</span>
+          <span class="service-tag">Sicherung</span>
+          <span class="service-tag">24/7</span>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-truck-flatbed"></i></div>
+        <h3>Fahrzeugtransporte</h3>
+        <p>Wir transportieren Fahrzeuge aller Art — von PKW und Motorrädern über Oldtimer bis hin zu Baumaschinen und landwirtschaftlichen Geräten.</p>
+        <div class="service-tags">
+          <span class="service-tag">Oldtimer</span>
+          <span class="service-tag">Baumaschinen</span>
+          <span class="service-tag">Überführung</span>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-circle-minus"></i></div>
+        <h3>Falschparker-Entfernung</h3>
+        <p>Parkplatzüberwachung und Entfernung von Falschparkern auf Ihrem Privatgelände. Schnell, legal und zuverlässig.</p>
+        <div class="service-tags">
+          <span class="service-tag">Privatgelände</span>
+          <span class="service-tag">Parkplatzüberwachung</span>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-recycle"></i></div>
+        <h3>Fahrzeugentsorgung</h3>
+        <p>Umweltgerechte Entsorgung und Recycling von Altfahrzeugen. Wir kümmern uns um alle bürokratischen Formalitäten.</p>
+        <div class="service-tags">
+          <span class="service-tag">Altfahrzeug</span>
+          <span class="service-tag">Recycling</span>
+          <span class="service-tag">Abmeldung</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WARUM WIR ═══ -->
+<section class="why-us" id="warum-wir">
+  <div class="container">
+    <div class="why-content">
+      <span class="section-tag">Warum STARK?</span>
+      <h2>Ihr verlässlicher Partner in jeder Situation</h2>
+      <p>Eine Panne oder ein Unfall passiert immer unerwartet. Umso wichtiger ist es, auf einen erfahrenen und zuverlässigen Partner zählen zu können.</p>
+      <div class="why-list">
+        <div class="why-item">
+          <div class="why-item-icon"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <h4>Immer erreichbar — Tag und Nacht</h4>
+            <p>Ob mitten in der Nacht, am Wochenende oder an Feiertagen: Wir sind 24 Stunden, 7 Tage die Woche für Sie da.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-item-icon"><i class="fa-solid fa-bolt"></i></div>
+          <div>
+            <h4>Schnelle Reaktionszeiten</h4>
+            <p>Durchschnittlich sind wir innerhalb von 30 Minuten bei Ihnen. Im Großraum Koblenz oft noch schneller.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-item-icon"><i class="fa-solid fa-euro-sign"></i></div>
+          <div>
+            <h4>Transparente Preise</h4>
+            <p>Keine versteckten Kosten, keine bösen Überraschungen. Sie erhalten vor Beginn der Arbeiten einen klaren Kostenüberblick.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-item-icon"><i class="fa-solid fa-award"></i></div>
+          <div>
+            <h4>Erfahrung & Professionalität</h4>
+            <p>Unser geschultes Team verfügt über jahrelange Erfahrung und modernste Ausrüstung für alle Arten von Fahrzeugbergungen.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-item-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+          <div>
+            <h4>Großes Einsatzgebiet</h4>
+            <p>Wir sind in über 50 Ortschaften im Umkreis von 100 km rund um Koblenz im Einsatz.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="why-visual">
+      <h3>Unsere Einsatzbilanz</h3>
+      <div class="why-big-number">100<span style="font-size:2.5rem">km</span></div>
+      <div class="why-big-label">Einsatzradius rund um Koblenz</div>
+      <ul class="why-checklist">
+        <li><i class="fa-solid fa-check"></i>Zertifiziertes Fachpersonal</li>
+        <li><i class="fa-solid fa-check"></i>Moderner Fuhrpark</li>
+        <li><i class="fa-solid fa-check"></i>Transparente Kostenabrechnung</li>
+        <li><i class="fa-solid fa-check"></i>Versicherungsabwicklung möglich</li>
+        <li><i class="fa-solid fa-check"></i>Europcar Mietwagen-Partner</li>
+        <li><i class="fa-solid fa-check"></i>Anhängerverleih verfügbar</li>
+        <li><i class="fa-solid fa-check"></i>WhatsApp Kontakt möglich</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EMERGENCY BANNER ═══ -->
+<section class="emergency">
+  <div class="container">
+    <div class="emergency-text">
+      <h2><i class="fa-solid fa-triangle-exclamation" style="margin-right:12px"></i>Notfall? Sofort anrufen!</h2>
+      <p>Rund um die Uhr erreichbar — wir sind in kürzester Zeit bei Ihnen.</p>
+    </div>
+    <div class="emergency-actions">
+      <a href="tel:026196095500" class="btn-white">
+        <i class="fa-solid fa-phone"></i>
+        0261 / 960 955-0
+      </a>
+      <a href="https://wa.me/49261960955" target="_blank" class="btn-outline-white">
+        <i class="fa-brands fa-whatsapp"></i>
+        WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICEGEBIET ═══ -->
+<section class="area" id="servicegebiet">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Servicegebiet</span>
+      <h2>Wir kommen zu Ihnen</h2>
+      <p>Unser Einsatzgebiet umfasst über 50 Ortschaften im Umkreis von 100 km rund um Koblenz.</p>
+    </div>
+    <div class="area-grid">
+      <div class="area-list-wrap">
+        <h3><i class="fa-solid fa-map-location-dot"></i>Unsere Einsatzgebiete</h3>
+        <div class="area-cities">
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Koblenz</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Mülheim-Kärlich</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Andernach</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Neuwied</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Montabaur</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Lahnstein</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Bad Ems</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Boppard</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Cochem</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Mayen</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Bendorf</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Sinzig</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Remagen</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Linz am Rhein</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>Dierdorf</div>
+          <div class="city-tag"><i class="fa-solid fa-location-dot"></i>& viele mehr</div>
+        </div>
+      </div>
+      <div class="area-info">
+        <h3>Schnell vor Ort</h3>
+        <div class="area-info-item">
+          <i class="fa-solid fa-stopwatch"></i>
+          <div>
+            <h4>Durchschnittliche Reaktionszeit</h4>
+            <p>Oft innerhalb von 30 Minuten bei Ihnen — im Stadtgebiet Koblenz meist noch schneller.</p>
+          </div>
+        </div>
+        <div class="area-info-item">
+          <i class="fa-solid fa-road"></i>
+          <div>
+            <h4>Autobahnabschnitte</h4>
+            <p>A61, A3, A48, A565 — wir sind auf allen wichtigen Autobahnabschnitten der Region im Einsatz.</p>
+          </div>
+        </div>
+        <div class="area-info-item">
+          <i class="fa-solid fa-clock"></i>
+          <div>
+            <h4>Nacht- und Wochenendservice</h4>
+            <p>Kein Aufpreis für Nacht-, Wochenend- oder Feiertagseinsätze — wir sind immer für Sie da.</p>
+          </div>
+        </div>
+        <div class="area-info-item">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <h4>Direkte Leitung</h4>
+            <p>Sie erreichen uns sofort — kein Callcenter, keine Warteschleifen.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ KONTAKT ═══ -->
+<section class="contact" id="kontakt">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-form-wrap">
+        <span class="section-tag">Kontakt</span>
+        <h2>Schreiben Sie uns</h2>
+        <p>Für alle Anfragen, die kein sofortiger Notfall sind — wir melden uns schnellstmöglich bei Ihnen. Im Notfall bitte immer direkt anrufen!</p>
+        <form id="contactForm" onsubmit="submitForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Ihr Name *</label>
+              <input type="text" id="name" name="name" placeholder="Max Mustermann" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Telefon *</label>
+              <input type="tel" id="phone" name="phone" placeholder="0261 / ..." required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">E-Mail</label>
+            <input type="email" id="email" name="email" placeholder="ihre@email.de" />
+          </div>
+          <div class="form-group">
+            <label for="service">Art der Anfrage</label>
+            <select id="service" name="service">
+              <option value="">— Bitte wählen —</option>
+              <option>Pannenhilfe</option>
+              <option>Abschleppdienst</option>
+              <option>Fahrzeugtransport</option>
+              <option>Unfallbergung</option>
+              <option>Falschparker-Entfernung</option>
+              <option>Fahrzeugentsorgung</option>
+              <option>Anhängerverleih</option>
+              <option>Sonstiges</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Ihre Nachricht *</label>
+            <textarea id="message" name="message" placeholder="Beschreiben Sie kurz Ihr Anliegen..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">
+            <i class="fa-solid fa-paper-plane"></i>
+            Nachricht senden
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i>
+            Vielen Dank! Wir melden uns so schnell wie möglich bei Ihnen.
+          </div>
+        </form>
+      </div>
+      <div class="contact-info-box">
+        <div class="contact-card">
+          <h3><i class="fa-solid fa-address-book"></i>Kontaktdaten</h3>
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h4>Telefon (24/7 Notfall)</h4>
+              <a href="tel:026196095500">0261 / 960 955-0</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-brands fa-whatsapp"></i>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/49261960955" target="_blank">Jetzt schreiben</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h4>E-Mail</h4>
+              <a href="mailto:Info@stark-abschleppdienst.de">Info@stark-abschleppdienst.de</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h4>Adresse</h4>
+              <p>Florinskaul 7<br>56218 Mülheim-Kärlich</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <h4>Öffnungszeiten</h4>
+              <p>00:00 – 24:00 Uhr<br>365 Tage im Jahr</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3><i class="fa-solid fa-share-nodes"></i>Social Media</h3>
+          <div class="social-links">
+            <a href="#" class="social-link fb" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-link ig" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link tt" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://wa.me/49261960955" class="social-link wa" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#home">
+          <div class="logo-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+          <span>STARK <span class="stark">Abschlepp</span></span>
+        </a>
+        <p>Ihr zuverlässiger Partner bei Panne, Unfall und Fahrzeugtransport — 24 Stunden, 7 Tage die Woche im Raum Koblenz und Umgebung.</p>
+        <div class="social-links">
+          <a href="#" class="social-link fb" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link ig" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link tt" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://wa.me/49261960955" class="social-link wa" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Leistungen</h4>
+        <ul>
+          <li><a href="#leistungen">Pannenhilfe</a></li>
+          <li><a href="#leistungen">Abschleppdienst</a></li>
+          <li><a href="#leistungen">Unfallbergung</a></li>
+          <li><a href="#leistungen">Fahrzeugtransport</a></li>
+          <li><a href="#leistungen">Falschparker</a></li>
+          <li><a href="#leistungen">Fahrzeugentsorgung</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Unternehmen</h4>
+        <ul>
+          <li><a href="#warum-wir">Über uns</a></li>
+          <li><a href="#servicegebiet">Servicegebiet</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+          <li><a href="#">Jobs</a></li>
+          <li><a href="#">Anhängerverleih</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <a href="tel:026196095500">0261 / 960 955-0</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <a href="mailto:Info@stark-abschleppdienst.de">Info@stark-abschleppdienst.de</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Florinskaul 7<br>56218 Mülheim-Kärlich</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 STARK Abschleppdienst. Alle Rechte vorbehalten.</span>
+      <span>
+        <a href="#">Impressum</a> &nbsp;·&nbsp;
+        <a href="#">Datenschutz</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ FLOATING CALL BUTTON (Mobile) ═══ -->
+<a href="tel:026196095500" class="float-call" aria-label="Jetzt anrufen">
+  <i class="fa-solid fa-phone"></i>
+</a>
+
+<script>
+  function toggleMenu() {
+    const menu = document.getElementById('mobileMenu');
+    menu.classList.toggle('open');
+  }
+
+  function submitForm(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.form-submit');
+    btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Wird gesendet...';
+    btn.disabled = true;
+    setTimeout(() => {
+      document.getElementById('formSuccess').classList.add('show');
+      e.target.reset();
+      btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Nachricht senden';
+      btn.disabled = false;
+    }, 1200);
+  }
+
+  // Smooth scroll + close mobile menu on nav link click
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
